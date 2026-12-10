@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="styles/main.css">
     <link rel="stylesheet" href="styles/gift-animation.css">
     <link rel="stylesheet" href="styles/aurora-theme.css">
+    <link rel="stylesheet" href="styles/piano-theme.css">
 </head>
 <body>
     <h1>Eres un Back estresado? <br> Mira estos colorinxis de Front</h1>
@@ -17,7 +18,7 @@
         <button onclick="toggleMenu()" id="menu-button">Temas</button>
         <div id="menu" class="menu-hide">
             <div class="recomendations-container">
-                <h3>Recomendaciones</h3>
+                <h3>Destacados</h3>
                 <div class="recomendations-buttons">
                     <button onclick="changeColor(2)">Fav Jova</button>
                     <button onclick="changeColor(9); createConsertTheme()">Concierto</button>
@@ -39,6 +40,7 @@
                     <button onclick="changeColor(4); iniciarCaidaDeHojas('images/fall-leaf-2.png', 20);">Otoño</button>
                     <button onclick="changeColor(6)">Eclipse</button>
                     <button onclick="changeColor(10); createAuroraTheme()">Aurora</button>
+                    <button onclick="changeColor(11); createPiano(); playSong(silentNight, 1500, 400)" class="newButton">Piano</button>
                 </div>
             </div>
             <div class="turnoff-container">
@@ -53,5 +55,6 @@
     <script src="new-button.js"></script>
     <script src="concert-button.js"></script>
     <script src="auroraButton.js"></script>
+    <script src="piano-theme.js"></script>
 </body>
 </html>

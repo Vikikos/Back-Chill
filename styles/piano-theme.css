@@ -1,0 +1,60 @@
+:root {
+  --octave-total: 3;
+  --white-key-total: calc(7 * var(--octave-total));
+  --key-width: calc(100vw / var(--white-key-total));
+  --black-key-width: calc(var(--key-width) - 10px);
+}
+
+.bg_color_11 {
+    background-color: bisque;
+}
+
+.whiteKeysContainer, .blackKeysContainer {
+    display: flex;
+    flex-direction: row;
+}
+.blackKeysContainer {
+    position: absolute;
+    top: 0;
+    transform: translateX(calc(var(--black-key-width) / 2));
+}
+
+.whiteKey {
+    height: 100dvh;
+    width: var(--key-width);
+    background-color: #ffffff;
+    box-shadow: 2px 2px 3px #745f5a65, inset 2px 0px 3px #745f5a65;
+    transition: all 0.3s;
+}
+
+.whiteKey:active {
+    background-color: #e6e6e6;
+    box-shadow: inset 2px 0px 4px #58464165;
+}
+
+.press-white {
+    background-color: #e6e6e6;
+    box-shadow: inset 2px 0px 4px #58464165;
+}
+
+
+.blackKey {
+    height: 60dvh;
+    width: var(--black-key-width);
+    background-color: #000;
+    margin-left: 10px;
+    border-radius: 0 0 5px 5px;
+    box-shadow: 3px 3px 5px #58464165;
+    transition: all 0.3s;
+}
+
+.press-black {
+    background-color: #3a3a3a;
+    box-shadow: inset 0px 5px 15px #000000;
+}
+
+.blackKey:nth-child(8n + 3),
+.blackKey:nth-child(8n + 6),
+.blackKey:nth-child(8n + 8){
+    margin-left: calc(var(--key-width) + 10px);
+}

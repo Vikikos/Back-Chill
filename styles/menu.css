@@ -78,6 +78,14 @@
 
 }
 
+.newButton::before {
+    content: 'New';
+    background-color: #abd7ff;
+    padding: 0.2em 0.3em;
+    border-radius: 5px;
+    position: absolute;
+    transform: translate(30px , -15px) rotate(10deg);
+}
 
     .recomendations-container, .seasonal-container, .all-container{
         display: flex;
