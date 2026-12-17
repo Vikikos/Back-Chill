@@ -1,4 +1,5 @@
-const canvas = document.getElementById("fireworks");
+function createCanvas() {
+    const canvas = document.createElement('canvas');
     const ctx = canvas.getContext("2d");
 
     let particles = [];
@@ -164,4 +165,8 @@ const canvas = document.getElementById("fireworks");
       launchFirework(event.clientX, event.clientY);
     });
 
+    document.appendChild('canvas');
+
     animate();
+
+}
