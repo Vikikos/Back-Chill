@@ -1,5 +1,7 @@
 function createCanvas() {
     const canvas = document.createElement('canvas');
+    const divBg = document.querySelector('#bgColors');
+    divBg.appendChild(canvas);
     const ctx = canvas.getContext("2d");
 
     let particles = [];
@@ -164,8 +166,6 @@ function createCanvas() {
     canvas.addEventListener("click", event => {
       launchFirework(event.clientX, event.clientY);
     });
-
-    document.appendChild('canvas');
 
     animate();
 
