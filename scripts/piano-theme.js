@@ -118,4 +118,3 @@ function startRandomKeys(interval = 1500, pressTime = 300) {
     }, pressTime);
   }, interval);
 }
-
