@@ -189,7 +189,7 @@ function createCanvas() {
     {
       x: 0.2,
       y: 0.4,
-      delay: 800,
+      delay: 1000,
       color: "#F07800"
     },
 
@@ -197,7 +197,7 @@ function createCanvas() {
     {
       x: 0.8,
       y: 0.4,
-      delay: 1600,
+      delay: 3000,
       color: "#C50057"
     },
 
@@ -205,7 +205,7 @@ function createCanvas() {
     {
       x: 0.35,
       y: 0.2,
-      delay: 3000,
+      delay: 5000,
       color: "#ffd49c"
     },
 
@@ -213,7 +213,7 @@ function createCanvas() {
     {
       x: 0.65,
       y: 0.2,
-      delay: 3800,
+      delay: 6000,
       color: "#E32B35"
     },
 
@@ -221,34 +221,33 @@ function createCanvas() {
     {
       x: 0.10,
       y: 0.40,
-      delay: 4500,
+      delay: 8000,
       color: "#C50057"
     },
     {
       x: 0.30,
       y: 0.30,
-      delay: 4500,
+      delay: 8000,
       color: "#D00036"
     },
     {
       x: 0.50,
       y: 0.20,
-      delay: 4500,
+      delay: 8000,
       color: "#E32B35"
     },
     {
       x: 0.70,
       y: 0.30,
-      delay: 4500,
+      delay: 8000,
       color: "#E94E0F"
     },
     {
       x: 0.90,
       y: 0.40,
-      delay: 4500,
+      delay: 8000,
       color: "#F07800"
     }
-
   ];
 
   // ==========================================
@@ -273,7 +272,7 @@ function createCanvas() {
   // Repetir la secuencia cada 6 segundos
   setInterval(() => {
     playFireworkSequence();
-  }, 8000);
+  }, 10000);
 
   // ==========================================
   // FUEGOS AL HACER CLIC
